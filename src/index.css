@@ -5,10 +5,13 @@
   --font-display: "Anton", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
   
-  --color-reaper-bg: #050505;
-  --color-reaper-accent: #F27D26;
-  --color-reaper-ink: #FFFFFF;
-  --color-reaper-muted: #8E9299;
+  --color-reaper-bg: #FFFFFF;
+  --color-reaper-surface: #F8FAFC;
+  --color-reaper-accent: #002D72; /* Deep Navy */
+  --color-reaper-gold: #D4AF37;   /* Professional Gold */
+  --color-reaper-ink: #0F172A;    /* Slate 900 */
+  --color-reaper-muted: #64748B;  /* Slate 500 */
+  --color-reaper-border: #E2E8F0; /* Slate 200 */
 }
 
 @layer base {

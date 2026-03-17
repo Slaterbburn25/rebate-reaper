@@ -1,0 +1,7 @@
+{
+  "name": "The Rebate Reaper",
+  "description": "Agentic AI platform for automated financial recovery. Identifies and claws back funds from corporations and government entities.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

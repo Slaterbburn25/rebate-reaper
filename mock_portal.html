@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Corporate Claim Portal (Mock)</title>
+    <style>
+        body { background: #1a1a1a; color: #fff; font-family: monospace; padding: 50px; }
+        .form-container { border: 1px solid #333; padding: 20px; max-width: 500px; }
+        input, button { display: block; width: 100%; margin: 10px 0; padding: 10px; background: #000; color: #fff; border: 1px solid #333; }
+        button { background: #ff3e00; font-weight: bold; cursor: pointer; }
+        #status { display: none; color: #00ff00; }
+    </style>
+</head>
+<body>
+    <h1>CORPORATE CLAIM PORTAL</h1>
+    <div class="form-container">
+        <label>Claim ID</label>
+        <input type="text" id="claim_id">
+        <label>Claim Type</label>
+        <input type="text" id="claim_type">
+        <label>Estimated Value</label>
+        <input type="text" id="claim_value">
+        <label>Upload LPA Authorization (PDF)</label>
+        <input type="file" id="lpa_upload">
+        <button id="submit_claim" onclick="submitClaim()">SUBMIT CLAIM</button>
+        <div id="status">CLAIM SUBMITTED SUCCESSFULLY. STATUS: PENDING REVIEW.</div>
+    </div>
+    <script>
+        function submitClaim() {
+            document.getElementById('status').style.display = 'block';
+            document.getElementById('submit_claim').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
